@@ -1,0 +1,1058 @@
+    /* Global Reset Section */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    max-width: 1400px;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    background-color: black;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* Header Section */
+.head {
+    margin-top: 0;
+    background-color: rgb(68, 64, 64);
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    width: 1110px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.head .ul1 {
+    width: 717px;
+    height: 18px;
+    display: flex;
+    list-style: none;
+    gap: 70px;
+    justify-content: space-between;
+}
+.head .ul2 {
+    width: 107px;
+    height: 18px;
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+}
+.head .ul1 a {
+    color: rgb(146, 144, 144);
+    list-style: none;
+    text-decoration: none;
+}
+.ul1 li a {
+    display: inline-block;   /* Important for transform */
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.ul1 li a:hover {
+    color: white;
+    background-color: blue;
+    border-radius: 5PX;
+    padding: 5PX;
+    transform: scale(1.1);   /* Now it will actually scale */
+}
+
+.head .ul2 i {
+    color: rgb(153, 150, 150);
+}
+.ul2 li a i.fa-facebook {
+    color: #1877F2; /* Facebook blue */
+}
+
+.ul2 li a i.fa-whatsapp {
+    color: #25D366; /* WhatsApp green */
+}
+
+.ul2 li a i.fa-envelope-open-text {
+    color: #EA4335; /* Gmail Red */
+}
+
+/* Section 1 Main */
+.sec1 {
+        max-width: 1400px;
+    width: 100%;
+    height: 700px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Section 1 Top */
+.sec1 .top {
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+}
+.sec1 .top .abc {
+    width: 538px;
+    height: 247px;
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.sec1 .top .pic-1 {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    display: flex;
+}
+.sec1 .top h2 {
+    color: white;
+    font-family: sans-serif;
+    font-size: 30px;
+}
+.sec1 .top p {
+    color: rgb(197, 184, 184);
+    font-family: sans-serif;
+    font-size: 18px;
+}
+.pic-1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    object-position: top center;
+    display: flex;
+}
+.pic-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.abc button {
+    width: 50%;
+    padding: 16px 24px;
+    background-color: green;
+    color: white;
+    font-weight: 600;
+    border: none;
+}
+
+/* Section 1 Bottom */
+.bottom {
+    padding: 20px;
+    display: flex;
+    gap: 0px;
+    justify-content: center;
+    flex-direction: column;
+}
+.bottom h3 {
+    color: white;
+    font-family: sans-serif;
+    padding: 0px 20px;
+}
+.bottom .logos {
+    width: 80%;
+    height: 50%;
+    padding: 10px;
+    justify-content: center;
+    align-self: center;
+    align-items: center;
+    display: flex;
+}
+.logos ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(134, 127, 127);
+}
+
+/* Section 1 Responsive */
+
+/* Media Query LAST */
+@media (max-width: 1200px) {
+    .sec1 {
+        width: 100% !important;
+        height: auto;
+        padding: 0px 20px;
+    }
+    .pic-1 img {
+        width: 250px;
+        height: 250px;
+    }
+}
+@media (max-width: 1120px) {
+    .head {
+        width: 100% !important;
+        gap: 10px;
+        padding: 10px;
+        justify-content: center;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+    .head .ul1 {
+        width: 100% !important;
+        justify-content: center !important;
+        gap: 20px;
+    }
+    .bottom .logos {
+        width: 100%;
+    }
+}
+@media (max-width: 700px) {
+    .logos ul {
+        font-size: 12px;
+        padding: 5px;
+        gap: 10px;
+    }
+    .head .ul1 {
+        font-size: 11px;
+        gap: 12px;
+    }
+    .sec1 .top p {
+        font-size: 15px;
+    }
+    .abc button {
+        width: 100%;
+    }
+    .pic-1 img {
+        width: 150px;
+        height: 150px;
+    }
+}
+@media (max-width: 400px) {
+    .sec1 .top p {
+        font-size: 10px;
+    }
+    .logos ul {
+        font-size: 10px;
+        padding: 5px;
+        gap: 6px;}
+            .abc button {
+        width: 120%;}
+    .head .ul1 {
+        font-size: 9px;
+        gap: 12px;
+    }
+
+
+}
+/* section 2 start */
+.top1 h2{
+    margin-top: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 33px;
+}
+.top2 {
+    color: black;
+    width: 100%;        /* full width on all devices */
+    max-width: 572px;   /* optional: original width for large screens */
+    height: auto;       /* height auto to fit wrapped text */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center; /* center text and allow wrap */
+    flex-wrap: wrap;    /* allow wrapping if flex items present */
+    word-wrap: break-word;   /* break long words */
+    overflow: visible;       /* ensure nothing is hidden */
+}
+
+.top2 p {
+    font-family: serif;
+    text-align: center;       /* center text */
+    font-size: 20px;
+    width: 100%;              /* take full width of parent */
+    word-wrap: break-word;    /* break long words */
+    overflow: visible;        /* ensure nothing is hidden */
+}
+
+.sec2
+{
+        max-width: 1400px;
+    margin: 0 auto;
+    width: 100%
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+}
+.sec2 .case-studies
+{
+    width: 1200px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    align-items: center;
+}
+
+.top1{color:black;
+width:213px;
+height: 40px;
+justify-content: center;
+align-items: center;
+display: flex;
+}
+.top2 {
+    width: 100%;           /* take full width */
+    max-width: 572px;      /* original width for larger screens */
+    display: block;        /* remove flex */
+    text-align: center;    
+    height: auto;          /* let height expand with content */
+    padding: 0 10px;       
+}
+
+.main2{
+    width: 892px;
+    height: 300px;
+    display: flex;
+}
+.main2 .left-2, 
+.main2 .pic-2{
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    color: black;
+    gap: 20px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+}
+.left-2{
+    justify-content: center;
+    padding-right: 30px;
+}
+.left-2 a{
+    padding: 15px 30px;
+    background-color: rgb(206, 157, 52);
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 14px;
+    font-size: 800;
+    font-family: sans-serif;
+    text-decoration: bold;
+
+}
+.left-2 a:hover {
+    background-color: rgb(168, 22, 22);
+    transform: scale(1.1) translate(4%);
+    font-size:16px ;
+}
+.pic-2 img{
+width: 100%;
+height: 100%;
+animation: pic-2 5s infinite;
+}
+@keyframes pic-2{
+0%{transform: scale(0.5);}
+20%{transform: scale(0.75);}
+30%{transform: scale(1);}
+50%{transform: scale(0.8);}
+50%{transform: scale(0.7);}
+60%{transform: rotate(10deg);}
+70%{transform: rotate(-10deg);}
+
+}
+
+/* SECTION-2 MAIN DIV2A STARTED */
+.main2a{
+    width: 892px;
+    height: 300px;
+    display: flex;
+}
+.left-2 h2,
+.left-2a h2{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.main2a .left-2a, 
+.main2a .pic-2a{
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    color: black;
+    gap: 20px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+}
+.left-2a{
+    justify-content: center;
+    padding-right: 30px;
+    order: 2;
+}
+.left-2a a{
+    padding: 15px 30px;
+    background-color: green;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 14px;
+    font-size: 800;
+    font-family: sans-serif;
+    text-decoration: bold;
+
+}
+.left-2a a:hover {
+    background-color: rgb(168, 22, 22);
+    transform: scale(1.1) translate(4%);
+    font-size:16px ;
+}
+.pic-2a img{
+width: 100%;
+height: 100%;
+animation: pic-2a 5s infinite;
+}
+@keyframes pic-2a{
+0%{transform: scale(0.5);}
+20%{transform: scale(0.75);}
+30%{transform: scale(1);}
+50%{transform: scale(0.8);}
+50%{transform: scale(0.7);}
+60%{transform: rotate(10deg);}
+70%{transform: rotate(-10deg);}
+
+}
+
+/* Section 2 main2b div start */
+.main2b{
+    width: 892px;
+    height: 300px;
+    display: flex;
+}
+
+.left-2b h2{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.main2b .left-2b, 
+.main2b .pic-2b{
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    color: black;
+    gap: 20px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+}
+.left-2b{
+    justify-content: center;
+    padding-right: 30px;
+
+}
+.left-2b a{
+    padding: 15px 30px;
+    background-color: blue;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 14px;
+    font-size: 800;
+    font-family: sans-serif;
+    text-decoration: bold;
+
+}
+.left-2b a:hover {
+    background-color: rgb(168, 22, 22);
+    transform: scale(1.1) translate(4%);
+    font-size:16px ;
+}
+.pic-2b img{
+width: 100%;
+height: 100%;
+animation: pic-2a 5s infinite;
+}
+@keyframes pic-2a{
+0%{transform: scale(0.5);}
+20%{transform: scale(0.75);}
+30%{transform: scale(1);}
+50%{transform: scale(0.8);}
+50%{transform: scale(0.7);}
+60%{transform: rotate(10deg);}
+70%{transform: rotate(-10deg);}
+}
+
+    /* <!-- meidia quries for sec2 --> */
+
+
+/* -------- SECTION 2 RESPONSIVE -------- */
+
+/* -------- SECTION 2 RESPONSIVE -------- */
+
+/* TABLET (max-width: 992px) */
+@media (max-width: 992px) {
+
+    .sec2 {
+        width: 95%;
+        padding: 20px;
+    
+    }
+
+    .sec2 .case-studies {
+        width: 100%;
+    }
+
+    .main2,
+    .main2a,
+    .main2b {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+        margin-bottom: 10px;
+    }
+
+    .pic-2a{
+        order: 6;
+    }
+
+    .left-2,
+    .left-2a,
+    .left-2b {
+        width: 100%;
+        padding: 0 !important;
+        align-items: center;
+        text-align: center;
+    }
+
+    .pic-2,
+    .pic-2a,
+    .pic-2b {
+        width: 100%;
+        height: auto;
+    }
+
+    .pic-2 img,
+    .pic-2a img,
+    .pic-2b img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .left-2 a,
+    .left-2a a,
+    .left-2b a {
+        width: auto;
+        font-size: 14px;
+        padding: 12px 24px;
+    }
+    .sec2 .main2,
+.sec2 .main2a {
+    margin-bottom: 120px;
+}
+
+}
+
+/* MOBILE (max-width: 600px) */
+@media (max-width: 600px) {
+
+    .sec2 {
+        width: 100%;
+        padding: 15px;
+        gap: 30px;
+    }
+
+    .top1 h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+.sec2 .main2,
+.sec2 .main2a {
+    margin-bottom: 120px;
+}
+
+/* last div ka extra gap remove */
+.sec2 .main2b {
+    margin-bottom: 0 !important;
+}
+
+    .top2 p {
+        padding: 0 40px;
+            font-family: serif;
+    text-align: center;       /* center text */
+    font-size: 15px;
+    width: 100%;              /* take full width of parent */
+    word-wrap: break-word;    /* break long words */
+    overflow: visible;        /* ensure nothing is hidden */
+
+    }
+
+    .main2,
+    .main2a,
+    .main2b {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        gap: 25px;
+    }
+
+    .left-2 h2,
+    .left-2a h2,
+    .left-2b h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .left-2,
+    .left-2a,
+    .left-2b {
+        align-items: center;
+        text-align: center;
+        padding: 0 !important;
+        width: 100%;
+    }
+
+    .left-2 a,
+    .left-2a a,
+    .left-2b a {
+        font-size: 12px;
+        padding: 10px 20px;
+    }
+
+    .pic-2 img,
+    .pic-2a img,
+    .pic-2b img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+}
+@media (max-width: 500px) {
+    .sec2 {
+        width: 100% !important;
+        margin: 0 auto !important;
+        padding: 0 10px;
+    }
+
+    .main2,
+    .main2a,
+    .main2b {
+        width: 100% !important;
+        margin: 0 auto !important;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+/* MOBILE GLOBAL FIX */
+@media (max-width: 500px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+    }
+
+    .sec2 {
+        width: 100% !important;
+        margin: 0 auto;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+.top2 p {
+    padding: 0 20px;
+    font-family: serif;
+    text-align: center;
+    font-size: 15px;
+    width: 100%;     
+    height: auto;
+    word-wrap: break-word;
+    overflow: visible;        /* ensure text is not hidden */
+    line-height: 1.5;         /* improve readability */
+}
+
+
+    /* bottom margin for spacing */
+    .sec2 .main2,
+    .sec2 .main2a {
+        margin-bottom: 120px; /* only between divs */
+    }
+
+    /* last div should not have extra bottom margin */
+    .sec2 .main2b {
+        margin-bottom: 0;
+    }
+
+    /* inner divs width and alignment */
+    .sec2 .main2,
+    .sec2 .main2a,
+    .sec2 .main2b {
+        width: 100% !important;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* images responsive */
+    .sec2 .main2 img,
+    .sec2 .main2a img,
+    .sec2 .main2b img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+}
+/* sec2 css end */
+
+/* start section 3 */
+.sec3{
+    max-width: 1400px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+}
+.sec3 .row1-review,
+.row2-review{   
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px;
+}
+.row1-review .review1,
+.row1-review .review2,
+.row2-review .review1,
+.row2-review .review2{
+
+    width: 445px;
+    height: 212px;
+    display: flex;
+    font-family:Arial, Helvetica, sans-serif;
+    flex-direction: column;
+    padding: 20px 20px;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+border-radius: 15px;
+}
+.review1,
+.review2{
+    border: 1 px solid gray;
+    background-color: rgb(37, 33, 33);
+}
+.review1:hover,
+.review2:hover{
+transform: translatey(2%);
+}
+
+.review1 p,
+.review2 p,
+.review1 p,
+.review2 p{
+    color: gray;
+}
+.review1 .secpart h3,
+.review2 .secpart h3{
+    color:whitesmoke;
+}
+
+.h-review{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px;
+    word-wrap: break-word;
+}
+.h-review h2{
+    color: white;
+    font-family:sans-serif;
+    font-size: 30px;
+}
+.h-review p{
+    color: white;
+    font-family:sans-serif;
+    font-size: 17px;
+}
+.secpart{
+width: 100%;
+height: 70px;
+display: flex;
+gap: 20px;
+align-items: center;
+color: rgb(235, 227, 227)
+font-family:Arial, Helvetica, sans-serif
+
+}
+.secpart img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+
+}
+
+.secpart h3{
+    color: aliceblue;
+}
+
+
+.sec4{
+    max-width: 1400px;
+    background-color: white;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+}
+.sec4 .row1-team,
+.row2-team{   
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px;
+}
+.row1-team .team1,
+.row1-team .team2,
+.row2-team .team1,
+.row2-team .team2{
+
+    width: 40%;
+    height: auto;
+    display: flex;
+    font-family:Arial, Helvetica, sans-serif;
+    flex-direction: column;
+    padding: 20px 20px;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+border-radius: 15px;
+}
+.team1,
+.team2{
+    border: 1 px solid gray;
+    background-color: rgb(37, 33, 33);
+}
+.team1:hover,
+.team2:hover{
+transform: translatey(2%);
+}
+
+.team1 p,
+.team2 p{
+    color: gray;
+}
+.team1 h2,
+.team2 h2{
+    color:white;
+}
+
+.team1 .teamsecpart h3,
+.team2 .teamsecpart h3{
+    color:whitesmoke;
+}
+
+.h-team{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px;
+    word-wrap: break-word;
+}
+.h-team h2{
+    font-family: sans-serif;
+    font-size: 40px;
+    color: red;
+    font-size: 30px;
+}
+.h-team p{
+    color: black
+    font-family:sans-serif;
+    font-size: 17px;
+}
+.teamsecpart{
+width: 100%;
+height: 50%;
+display: flex;
+gap: 20px;
+align-items: center;
+color: rgb(235, 227, 227)
+font-family:Arial, Helvetica, sans-serif
+
+}
+.teamsecpart img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+}
+
+.teamsecpart h3{
+    color: aliceblue;
+}
+
+/* Devices between 501px and 900px */
+@media (max-width: 900px) and (min-width: 501px) {
+    .h-team h2 {
+        font-size: 26px;
+    }
+
+    .h-team p {
+        font-size: 15px;
+    }
+
+    .teamsecpart h3 {
+        font-size: 16px;
+    }
+
+    .row1-team .team1,
+    .row1-team .team2,
+    .row2-team .team1,
+    .row2-team .team2 {
+        width: 45%;
+        padding: 15px;
+    }
+
+    .teamsecpart img {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+/* Devices 500px - 700px: aur kam font & image */
+@media (max-width: 700px) and (min-width: 501px) {
+    .h-team h2 {
+        font-size: 22px; /* aur chhota heading */
+    }
+
+    .h-team p {
+        font-size: 14px; /* paragraph aur chhota */
+    }
+
+    .teamsecpart h3 {
+        font-size: 14px;
+    }
+
+    .row1-team .team1,
+    .row1-team .team2,
+    .row2-team .team1,
+    .row2-team .team2 {
+        width: 48%; /* thoda aur flexible width */
+        padding: 12px;
+    }
+
+    .teamsecpart img {
+        width: 70px;
+        height: 70px;
+    }
+}
+
+
+@media (max-width:500px){
+.row1-review,
+.row2-review,
+.row1-team,
+.row2-team{
+    flex-direction: column;
+    width: 100%;
+    padding: 15PX;
+}
+.review1,
+.review2,
+.team1,
+.team2,
+.secpart,
+.teamsecpart{
+    width: 100%;
+    padding: 10px;
+}
+}
+@media (max-width: 500px) {
+
+    .row1-team,
+    .row2-team {
+        flex-direction: column;
+        width: 100%;
+        padding: 10px;
+        gap: 20px;
+    }
+
+    /* HIGH SPECIFICITY – YE 100% WORK KAREGA */
+    .row1-team .team1,
+    .row1-team .team2,
+    .row2-team .team2,
+    .row2-team .team1,
+    .row1-review .review1,
+    .row1-review .review2,
+    .row2-review .review1,
+    .row2-review .review2 {
+        width: 100% !important;
+        padding: 15px;
+    }
+}
+/* contact section start */
+.contact-banner {
+    max-width: 1400px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 20px 40px;
+    background: linear-gradient(90deg, #1e90ff, #32cd32);
+    color: white;
+    border-radius: 12px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-banner:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.contact-banner a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    margin: 0 5px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-banner a:hover {
+   background-color: black;
+   border-radius: 10PX;
+   padding: 5PX 10PX;
+    transform: scale(1.1);
+}
+
+.contact-banner i {
+    margin-right: 5px;
+}
+
+@media (max-width: 500px) {
+    .contact-banner {
+        font-size: 13px;
+        padding: 12px 15px;
+    }
+
+    .contact-banner a {
+        display: block;
+        margin: 8px 0;
+    }
+}

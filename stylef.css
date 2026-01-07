@@ -1,0 +1,329 @@
+/* ================= Reset ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ================= H1 ================= */
+h1 {
+  font-size: clamp(22px, 6vw, 8vh);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 20px auto;
+  padding: 10px 14px;
+  text-align: center;
+  background: linear-gradient(90deg, red, orange, green, white, blue, pink, red);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  animation: gradientMove 6s ease infinite;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: transform 0.3s ease, letter-spacing 0.3s ease;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+h1:hover {
+  transform: scale(1.05);
+  letter-spacing: 3px;
+}
+
+/* ================= Anchor Menu ================= */
+.atags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+  background-color: white;
+  padding: 12px 0;
+}
+
+.atags a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  padding: 8px 12px;
+  text-shadow: 0px 0px 20px;
+  transition: all 0.3s ease;
+}
+
+.atags a:hover {
+  color: red;
+  transform: scale(1.2);
+  border: 1px solid green;
+}
+
+/* ================= Mobile Style ================= */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 22px;
+    letter-spacing: 1px;
+    animation-duration: 10s;
+  }
+  .atags {
+    gap: 10px;
+    flex-direction: column;
+  }
+}
+
+/* ================= Tablet Style ================= */
+@media (min-width: 481px) and (max-width: 768px) {
+  h1 {
+    font-size: 32px;
+    letter-spacing: 1.2px;
+  }
+  .atags {
+    flex-wrap: wrap;
+  }
+}
+
+/* ================= Hero Section ================= */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 80vh; /* Full viewport height */
+  overflow: hidden;
+}
+
+/* Background layers with animation */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    url('https://img.freepik.com/premium-photo/always-together-beautiful-young-couple-looking-camera_425904-7446.jpg') center/cover no-repeat;
+  animation: slideBg 15s infinite linear;
+  pointer-events: none;
+}
+
+/* Keyframes for sliding animation */
+@keyframes slideBg {
+    0%{transform: scale(1.1)}
+    20%{transform: scale(1)}
+    40%{transform: scale(1.4)}
+    60%{transform: scale(0.98)}
+    80%{transform: scale(1.03)}
+}
+
+/* Hero content (text + button) */
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+.hero-content h2 {
+  font-size: clamp(28px, 5vw, 60px);
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: clamp(16px, 2.5vw, 22px);
+  margin-bottom: 20px;
+}
+
+.hero-content .cta-btn {
+  padding: 12px 25px;
+  background-color: red;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 5px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.hero-content .cta-btn:hover {
+  background-color: orange;
+  transform: scale(1.15);
+  box-shadow: 10px 10px 20px red;
+}
+
+/* ================= Mobile Hero ================= */
+@media (max-width: 480px) {
+  .hero {
+    height: 60vh;
+  }
+
+  .hero-content h2 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .hero-content .cta-btn {
+    padding: 10px 20px;
+  }
+}
+
+.product-section {
+  width: 100%;
+height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between; /* space between cards */
+  align-items: center;
+  padding: 20px;
+  background-color: rgba(0, 123, 255, 0.5); /* blue with 50% opacity */
+  box-sizing: border-box;
+  gap: 20px; /* space between cards */
+  backdrop-filter: blur(5px);
+
+}
+
+.product-card {
+  background-color: white;
+  flex: 1; /* all cards take equal width */
+  width: 23%; /* ensures gap works well */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  padding: 10px;
+  height: 100%;
+  position: relative;
+}
+
+.circle{
+  background-color: rgba(0, 0, 0, 0.538);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+position: absolute;
+top:5%;
+left:5%;
+color: white;
+display: flex;
+font-size: 10px;
+padding: 2px;
+text-wrap: wrap;
+justify-content: center;
+text-align: center;
+align-items: center;
+text-decoration: bold;
+font-weight: 700;
+
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.product-card h3 {
+  margin: 10px 0 5px 0;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.product-card p {
+  font-size: 1rem;
+  color: #ff4d4d;
+  font-weight: 600;
+}
+
+.card-buttons {
+  margin-top: auto;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+}
+
+.card-buttons button {
+  flex: 1;
+  padding: 8px 0;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.card-buttons .add-cart {
+  background-color: #ff9800;
+  color: white;
+  animation: slidebg 3s infinite;
+}
+
+.card-buttons .add-cart:hover {
+  background-color: #e68a00;
+  transform: scale(1.05) rotate(3deg);
+
+}
+
+.card-buttons .buy-now {
+  background-color: #4caf50;
+  color: white;
+}
+
+.card-buttons .buy-now:hover {
+  background-color: #449d48;
+  transform: scale(1.05);
+}
+
+/* Hover effect for card */
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+
+@media (min-width: 1500px) {
+  .product-card { min-width: 15%; }
+}
+@media (max-width: 1500px) {
+  .product-card { min-width: 18%; }
+}
+
+
+@media (max-width: 1024px) {
+  .product-card { min-width: 30%; }
+}
+
+@media (max-width: 768px) {
+  .product-card { min-width: 45%; }
+  .product-section { flex-wrap: wrap; gap: 15px; height: auto; }
+}
+
+
+@media (max-width: 480px) {
+  .product-section { flex-direction: column; }B
+}
+
+

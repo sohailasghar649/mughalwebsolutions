@@ -1,0 +1,200 @@
+/* Reset & basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+body {
+    line-height: 1.6;
+    color: #333;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.call-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #0d6efd;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.call-button:hover {
+    background-color: #0056b3;
+}
+
+
+/* Header */
+header {
+    background: #0d6efd;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+header h1 {
+    font-size: 2.5rem;
+}
+header p {
+    font-size: 1.2rem;
+}
+
+/* Navigation */
+
+.fashion{
+    width: 100%;
+    font-weight: 700;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: #333;
+}
+/* Hero Section */
+.hero {
+    background: url('https://media.licdn.com/dms/image/v2/D5612AQGWyeFhLQomJA/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1698353496292?e=2147483647&v=beta&t=y1YXKJX81hG9Zvp33cI8KZQAFDp0MaX6Ff7Gyov1QrY') no-repeat center center/cover;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    animation: hero 5s infinite;
+    position: relative;
+}
+
+.hero-ab {
+    justify-content: center;
+    background-color: #3333337e;
+    position: absolute;
+    width: 50%;
+    height: 50%;
+padding: 4px 10px;
+top: 20px;
+left: auto;
+
+}
+
+.hero h2 {
+    font-size: clamp(19px, 1.5vw, 24px); /* responsive paragraph font */
+    max-width: 100%;                      /* paragraph thoda zyada width le sakta hai */
+    text-align: center;                  /* center align */
+    line-height: 1.3;                    /* multiple lines comfortably */
+    color: #f0f0f0;
+    text-decoration: bold;
+}
+.hero p {
+    font-size: clamp(10px, 1.5vw, 24px); /* responsive paragraph font */
+    max-width: 100%;                      /* paragraph thoda zyada width le sakta hai */
+    text-align: center;                  /* center align */
+    line-height: 1.5;                    /* multiple lines comfortably */
+    color: #f0f0f0;
+    max-height: 90%;
+    text-align: justify;
+}
+
+
+@keyframes hero{
+
+0%{ background-image: url('https://media.istockphoto.com/id/670741276/photo/two-cheerful-girls-shopping-for-clothes.jpg?s=1024x1024&w=is&k=20&c=7WfknJ9kXh1S-ibg8cj8wqgjMVdwd3GGojW3myMPkSs=')}
+    100%{ background-image: url('https://media.istockphoto.com/id/1627892197/photo/shopping-with-girlfriend.jpg?s=1024x1024&w=is&k=20&c=df4U-edsltokdVUmrWQ5tI-9KNfoj7d5hn9sAyQffVU=')}
+
+}
+.e-commers {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+margin-top: 3%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    animation:e-commers 5s infinite;
+}
+
+@keyframes e-commers{
+
+0%{ background-image: url('https://plus.unsplash.com/premium_photo-1664201890375-f8fa405cdb7d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')}
+20%{ background-image: url('https://images.unsplash.com/photo-1664455340023-214c33a9d0bd?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')}
+100%{ background-image: url('https://images.unsplash.com/photo-1659353740113-2d76240c7a88?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEzfHx8ZW58MHx8fHx8')}
+
+
+}
+
+
+/* Services Section */
+.services {
+    padding: 60px 20px;
+    text-align: center;
+}
+.services h2 {
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    color: #0d6efd;
+}
+.service-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.service-box {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.service-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.service-box h3 {
+    margin-bottom: 15px;
+    color: #0d6efd;
+}
+.service-box p {
+    color: #555;
+}
+
+/* About Section */
+.about {
+    background: #e9ecef;
+    padding: 60px 20px;
+    text-align: center;
+}
+.about h2 {
+    margin-bottom: 20px;
+    color: #0d6efd;
+    font-size: 2.5rem;
+}
+.about p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+
+/* Footer */
+footer {
+    background: #0d6efd;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
